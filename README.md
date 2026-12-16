@@ -1,5 +1,7 @@
 # Lean formalization: no deterministic stepsize schedule attains the arcsine rate exactly
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25266921.svg)](https://doi.org/10.5281/zenodo.25266921)
+
 This repository contains the Lean 4 / Mathlib formalization accompanying the paper
 
 > Xin Wang, *No deterministic stepsize schedule attains the arcsine rate exactly* (preprint, 2026).
@@ -84,6 +86,12 @@ refer to the project's internal notes.
 
 The formal proofs were written with the help of AI coding assistants (Anthropic Claude, via
 Claude Code), and every proof is checked by the Lean kernel.
+
+## Archive
+
+Release `v1.0.1` is archived on Zenodo: version DOI
+[10.5281/zenodo.25266921](https://doi.org/10.5281/zenodo.25266921); concept DOI (always the latest
+version) [10.5281/zenodo.25266920](https://doi.org/10.5281/zenodo.25266920).
 
 ## License
 
