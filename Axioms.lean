@@ -1,0 +1,34 @@
+import Arcsine
+/-! 运行 `lake env lean Axioms.lean` 打印各顶层定理依赖的公理。 -/
+#print axioms Arcsine.Special.special_case
+#print axioms Arcsine.Special.q_lt
+#print axioms Arcsine.Special.special_case_beats_q
+#print axioms Arcsine.Cert.S2_isGreatest
+#print axioms Arcsine.Cert.S2_unique
+#print axioms Arcsine.Cert.fourStep_nonExp
+#print axioms Arcsine.Cert.fourStep_sum_gt
+#print axioms Arcsine.Cert.triangle_counterexample
+#print axioms Arcsine.Cert.wangHigh_not_nonExp
+#print axioms Arcsine.Cert.wangLow_not_nonExp
+#print axioms Arcsine.exists_gradClass_interp
+#print axioms Arcsine.RisingSun.density_one
+#print axioms Arcsine.integral_logCos_eq
+#print axioms Arcsine.dualIntegral
+#print axioms Arcsine.rf_fun
+#print axioms Arcsine.exists_bad_point
+#print axioms Arcsine.theoremA_of_dual
+#print axioms Arcsine.theoremA
+#print axioms Arcsine.v_gt_q
+#print axioms Arcsine.Cert.nonExp_one_hit
+#print axioms Arcsine.Cert.nonExp_two_hit
+#print axioms Arcsine.Cert.nonExp_adjacent_min_sq
+#print axioms Arcsine.Cert.nonExp_sum_le_giants
+#print axioms Arcsine.Cert.bddBy_one_hit
+#print axioms Arcsine.Cert.bddBy_adjacent
+#print axioms Arcsine.Cert.bddBy_one_hit'
+#print axioms Arcsine.Cert.bddBy_adjacent'
+#print axioms Arcsine.Cert.bddBy_sum_le_giants
+#print axioms Arcsine.potential_bound
+#print axioms Arcsine.count_bound
+#print axioms Arcsine.Cert.bddBy_count_bound
+#print axioms Arcsine.Cert.nonExp_count_bound

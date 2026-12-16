@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Lean formalization: no deterministic stepsize schedule attains the arcsine rate exactly"
+authors:
+  - family-names: Wang
+    given-names: Xin
+    affiliation: "School of Carbon Neutrality and Environment, Beijing Jiaotong University"
+version: "1.0.0"
+date-released: 2026-12-16
+license: Apache-2.0
+repository-code: "https://github.com/wx2422042349-wq/arcsine-derandomization-lean"
+keywords:
+  - Lean 4
+  - Mathlib
+  - gradient descent
+  - stepsize schedule
+  - arcsine distribution
